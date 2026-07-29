@@ -1,0 +1,15 @@
+PROTEZIONE MEDIA IMPLEMENTATA
+
+- Menu contestuale bloccato sui contenuti visuali
+- Trascinamento immagini/video disabilitato
+- Scorciatoie comuni F12, Ctrl+Shift+I/J/C, Ctrl+U e Ctrl+S intercettate
+- Download dei controlli video disabilitato con controlsList=nodownload
+- Picture-in-Picture e riproduzione remota disabilitati
+- Hotlink da domini esterni bloccato tramite .htaccess
+- Directory listing disabilitato
+- Header anti-indicizzazione e sicurezza aggiunti
+
+LIMITAZIONE TECNICA IMPORTANTE
+Qualunque immagine o video visualizzato nel browser viene comunque trasferito al dispositivo dell'utente.
+Non esiste una protezione HTML/JavaScript capace di impedirne in modo assoluto il recupero tramite strumenti avanzati, cache, registrazione schermo o traffico di rete.
+Queste misure eliminano i metodi semplici e scoraggiano la maggior parte degli utenti.

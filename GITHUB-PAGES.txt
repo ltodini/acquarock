@@ -1,0 +1,17 @@
+ACQUAROCK — PACCHETTO PER GITHUB PAGES
+
+Repository:
+https://github.com/ltodini/acquarock
+
+Pubblicazione:
+1. Caricare nella radice del repository tutto il contenuto di questa cartella.
+2. Aprire Settings > Pages.
+3. In Build and deployment scegliere Deploy from a branch.
+4. Selezionare main e /(root), quindi Save.
+
+Indirizzo previsto:
+https://ltodini.github.io/acquarock/
+
+NOTA MODULO CONTATTI
+GitHub Pages non esegue PHP. Il modulo è stato impostato per aprire il programma
+email del visitatore e indirizzare il messaggio a info@acquarock.com.
